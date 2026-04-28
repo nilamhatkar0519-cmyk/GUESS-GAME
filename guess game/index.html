@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Multi-Level Guessing Game</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Multi-Level Guessing Game</h1>
+
+    <label>Select Difficulty:</label>
+    <select id="difficulty">
+        <option value="10">Easy (1 - 10)</option>
+        <option value="50" selected>Medium (1 - 50)</option>
+        <option value="100">Hard (1 - 100)</option>
+    </select>
+
+    <button onclick="startGame()" class="start-btn">Start Game</button>
+
+    <div class="game-box">
+        <h2>🎯 Guess the Number!</h2>
+
+        <div class="input-section">
+            <input type="number" id="guess" placeholder="Enter number">
+            <button onclick="checkGuess()" class="submit-btn">Submit Guess</button>
+        </div>
+
+        <p id="message">Start guessing...</p>
+
+        <div class="info-box">
+            <div class="attempts">
+                ⏳ Attempts Left: <span id="attempts">6</span>
+            </div>
+
+            <div class="score">
+                🏆 Score: <span id="score">100</span>
+            </div>
+        </div>
+
+        <button onclick="restartGame()" class="replay-btn">Replay</button>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
